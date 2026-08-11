@@ -1,4 +1,4 @@
-# perfisvisibilidadeonline
+# Agregação visibilidade online
 Códigos de extração e agregação de dados de pesquisadores e suas pubicações na OpenAlex. A coleta foi realizada nos dumps de bancos de dados disponibilizados pelo Center for Science and Technology Studies (CWTS), da Universidade de Leiden.
 
 As tabelas geradas relacionam os pesquisadores, suas publicações e a atenção online recebida.
